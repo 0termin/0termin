@@ -1,6 +1,8 @@
 ### Hola! 👋
 
-### Single Page Projects
+---
+
+#### Single Page Projects
 
 [SPP](https://0termin.github.io/spp/index.html)
 
