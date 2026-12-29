@@ -2,9 +2,7 @@
 
 ---
 
-#### Single Page Projects
-
-[SPP](https://0termin.github.io/spp/index.html)
+[Single Page Projects](https://0termin.github.io/spp/index.html)
 
 <!--
 **0termin/0termin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
